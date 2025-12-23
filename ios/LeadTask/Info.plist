@@ -34,8 +34,18 @@
 		<key>NSAllowsLocalNetworking</key>
 		<true/>
 	</dict>
+	<key>NSCameraUsageDescription</key>
+	<string>LeadTask needs access to your camera to scan ID cards for OCR processing.</string>
+	<key>NSPhotoLibraryUsageDescription</key>
+	<string>LeadTask needs access to your photo library to upload ID card images for OCR processing.</string>
+	<key>NSPhotoLibraryAddUsageDescription</key>
+	<string>LeadTask needs permission to save photos to your photo library.</string>
 	<key>NSLocationWhenInUseUsageDescription</key>
-	<string></string>
+	<string>LeadTask needs your location to find nearby leads and show them on the map.</string>
+	<key>NSLocationAlwaysAndWhenInUseUsageDescription</key>
+	<string>LeadTask needs your location to track nearby leads and provide location-based updates.</string>
+	<key>NSLocationAlwaysUsageDescription</key>
+	<string>LeadTask uses your location in the background to keep you updated about nearby leads.</string>
 	<key>UILaunchStoryboardName</key>
 	<string>LaunchScreen</string>
 	<key>UIRequiredDeviceCapabilities</key>
